@@ -4,7 +4,7 @@
 
 I built Vivian to practice explaining technical topics in English. I can paste a script with alternating English and Chinese lines, listen to the English narration, and click either line to jump back to that passage. The SwiftUI player highlights both lines as the audio plays.
 
-The Python pipeline splits long scripts into segments so a retry can reuse completed audio. It assembles a single WAV file and maps speech timestamps back to the original text. Vivian uses VoiceStudio’s local service for speech synthesis and its Python environment for audio alignment. Live bilingual captions pair Apple Translation with either Apple Speech or Qwen speech recognition. The Qwen mode uses the same Python environment.
+I designed the Python workflow to split long scripts into segments, reuse completed audio on retry, assemble a single WAV file, and map speech timestamps back to the original text. Vivian runs speech synthesis and audio alignment on the Mac using its own Python runtime and locally installed models. Its live bilingual captions pair Apple Translation with on-device speech recognition.
 
 ## Future
 
